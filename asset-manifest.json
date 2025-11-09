@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/weatherreport12/static/css/main.6f6a0af8.css",
+    "main.js": "/weatherreport12/static/js/main.77439242.js",
+    "static/js/488.51f6a7ec.chunk.js": "/weatherreport12/static/js/488.51f6a7ec.chunk.js",
+    "index.html": "/weatherreport12/index.html",
+    "main.6f6a0af8.css.map": "/weatherreport12/static/css/main.6f6a0af8.css.map",
+    "main.77439242.js.map": "/weatherreport12/static/js/main.77439242.js.map",
+    "488.51f6a7ec.chunk.js.map": "/weatherreport12/static/js/488.51f6a7ec.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6f6a0af8.css",
+    "static/js/main.77439242.js"
+  ]
+}
